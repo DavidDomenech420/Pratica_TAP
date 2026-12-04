@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>{{nombre}} - SalaFlex</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 0; background: #f4f4f4; }
+.nav { background: #2c3e50; padding: 12px 24px; }
+.nav a { color: white; margin-right: 18px; text-decoration: none; font-weight: bold; }
+.contenido { max-width: 900px; margin: 24px auto; background: white; padding: 24px; border-radius: 6px; }
+table { border-collapse: collapse; width: 100%; margin-top: 12px; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+th { background: #ecf0f1; }
+.error { background: #fdecea; color: #b71c1c; padding: 10px; border-radius: 4px; margin-bottom: 12px; }
+.nota { color: #777; font-size: 0.9em; }
+.boton { display: inline-block; background: #2c3e50; color: white; padding: 8px 16px; border-radius: 4px; text-decoration: none; margin-top: 10px; }
+</style>
+</head>
+<body>
+<div class="nav">
+  <a href="/">Inicio</a>
+  <a href="/salas">Salas</a>
+  <a href="/reservar">Nueva reserva</a>
+  <a href="/disponibilidad">Disponibilidad</a>
+</div>
+<div class="contenido">
+  <h1>Sala {{nombre}}</h1>
+  <p>Capacidad: {{capacidad}} personas | Planta: {{planta}} | Equipamiento: {{equipamiento}}</p>
+  <a class="boton" href="/reservar?salaId={{id}}">Reservar esta sala</a>
+  <h2>Reservas</h2>
+  <table>
+    <tr><th>Fecha</th><th>Horario</th><th>Reservada por</th><th>Motivo</th></tr>
+    {{filas}}
+  </table>
+</div>
+</body>
+</html>

@@ -1,0 +1,13 @@
+id;salaId;fecha;horaInicio;horaFin;email;motivo
+1;1;2026-06-15;10:00;11:00;ana.ruiz@acme.es;Revisión de roadmap
+2;1;2026-06-15;15:00;16:30;luis.fernandez@acme.es;Retro del sprint
+3;2;2026-06-15;09:00;10:00;pedro.santos@acme.es;Llamada con cliente
+4;4;2026-06-16;12:00;14:00;carmen.diaz@acme.es;Formación interna
+5;3;2026-06-16;10:30;11:00;marta.gomez@acme.es;Entrevista
+6;2;2026-06-17;16:00;17:00;ana.ruiz@acme.es;Demo producto
+7;6;2026-06-17;09:00;09:30;luis.fernandez@acme.es;Daily ampliada
+8;1;2026-06-18;11:00;12:00;pedro.santos@acme.es;Negociación contrato
+9;5;2026-06-18;13:00;13:30;carmen.diaz@acme.es;Llamada 1:1
+10;4;2026-06-19;09:00;11:00;ana.ruiz@acme.es;Planificación trimestre
+11;3;2026-06-10;12:00;12:30;luis.fernandez@acme.es;Revisión de código
+12;6;2026-06-10;17:00;18:00;marta.gomez@acme.es;Reserva de prueba
